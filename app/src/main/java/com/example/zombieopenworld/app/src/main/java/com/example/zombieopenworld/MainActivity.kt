@@ -54,7 +54,8 @@ class MainActivity : Activity() {
         side.addView(btn("السلاح") {
             surface.queueEvent {
                 val w = renderer.world
-                w.setWeapon(if (w.weapon == Weapon.RIFLE) Weapon.SNIPER else Weapon.RIFLE)
+                w.equipWeapon(if (w.weapon == Weapon.RIFLE) Weapon.SNIPER else Weapon.RIFLE)
+
             }
         })
         gyroBtn = btn("") { toggleGyro() }
